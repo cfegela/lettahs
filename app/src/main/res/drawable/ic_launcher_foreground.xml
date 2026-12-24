@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Letter tile in #1A73E8 inside the adaptive circle safe zone -->
+    <path
+        android:fillColor="#1A73E8"
+        android:pathData="M36,32 h36 a4,4 0 0 1 4,4 v36 a4,4 0 0 1 -4,4 h-36 a4,4 0 0 1 -4,-4 v-36 a4,4 0 0 1 4,-4 z" />
+    <!-- Pecita "L" glyph, optically centered in the tile -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M48.15 40.00C47.23 40.00 46.62 40.76 46.62 41.53C46.62 42.09 46.87 42.34 46.87 44.07C46.87 49.01 45.85 58.12 45.85 61.89C45.85 67.29 52.47 68.00 60.62 68.00C61.43 68.00 62.15 67.29 62.15 66.47C62.15 65.66 61.43 64.95 60.62 64.95C51.45 64.95 48.91 63.62 48.91 61.89C48.91 58.53 49.93 49.32 49.93 44.07C49.93 41.48 49.77 40.00 48.15 40.00Z" />
+</vector>
